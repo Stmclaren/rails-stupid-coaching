@@ -8,3 +8,23 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+#form-container {
+  margin: 10px, auto;
+  width: 500px;
+  padding: 15px;
+  align-items: center;
+}
+
+button {
+    text-decoration: none;
+    display: inline-block;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.card {
+    margin: 5px, auto;
+    width: 500px;
+    align-items: center;
+}
