@@ -28,3 +28,7 @@ button {
     width: 500px;
     align-items: center;
 }
+
+p {
+    font-style: bold;
+}
